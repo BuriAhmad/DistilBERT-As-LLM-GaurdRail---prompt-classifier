@@ -1,0 +1,11 @@
+.DS_Store
+.hf_token
+.venv/
+results.zip
+results/models/
+results/train_split.parquet
+results/val_split.parquet
+results/test_split.parquet
+results/__results___files/
+results/__huggingface_repos__.json
+Burhan Ahmad - Resume.pdf

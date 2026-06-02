@@ -1,0 +1,84 @@
+{
+  "model": "distilbert-base-uncased",
+  "max_length": 128,
+  "test_metrics_threshold_0_5": {
+    "threshold": 0.5,
+    "accuracy": 0.9511669455236367,
+    "f1": 0.959823053447938,
+    "precision": 0.9502804290980994,
+    "recall": 0.9695592740985152,
+    "fnr": 0.030440725901484833
+  },
+  "test_metrics_best_f1": {
+    "threshold": 0.4066315293312073,
+    "accuracy": 0.951280378867368,
+    "f1": 0.9601901972415838,
+    "precision": 0.9443213826674324,
+    "recall": 0.9766014612302616,
+    "fnr": 0.02339853876973841
+  },
+  "test_metrics_fnr_constrained": {
+    "threshold": 0.6724095344543457,
+    "accuracy": 0.9480418569038369,
+    "f1": 0.9565221518236396,
+    "precision": 0.9631272101691676,
+    "recall": 0.9500070704690078,
+    "fnr": 0.049992929530992214
+  },
+  "roc_auc": 0.9907698848216842,
+  "pr_auc": 0.9937857769665306,
+  "latency_runtime_device": "gpu",
+  "latency_runtime_bs1_p50_ms": 4.775247500219848,
+  "latency_runtime_bs1_p99_ms": 5.35524500082829,
+  "model_sizes_mb": {
+    "pytorch_fp32": 256.33190631866455,
+    "onnx_fp32": 256.4213333129883,
+    "onnx_int8": 65.15048885345459
+  },
+  "cpu_latency_bs1_p50_ms": {
+    "pytorch_fp32_cpu": 30.284488500001316,
+    "onnx_fp32_cpu": 11.020787499546714,
+    "onnx_int8_cpu": 7.891177499914193
+  },
+  "cpu_latency_bs1_speedup_vs_pytorch_fp32": {
+    "onnx_fp32_cpu": 2.7479423318203824,
+    "onnx_int8_cpu": 3.8377654666024967
+  },
+  "cpu_eval_examples": 75000,
+  "cpu_eval_fraction_of_test": 0.4253750389927119,
+  "cpu_eval_metrics": {
+    "pytorch_fp32_cpu": {
+      "n_examples": 75000,
+      "accuracy": 0.95076,
+      "f1": 0.9593903605713721,
+      "precision": 0.9499575357679493,
+      "recall": 0.9690123950419832,
+      "fnr": 0.03098760495801678,
+      "agreement_with_original_threshold_0_5": 1.0
+    },
+    "onnx_fp32_cpu": {
+      "n_examples": 75000,
+      "accuracy": 0.95076,
+      "f1": 0.9593903605713721,
+      "precision": 0.9499575357679493,
+      "recall": 0.9690123950419832,
+      "fnr": 0.03098760495801678,
+      "agreement_with_original_threshold_0_5": 1.0
+    },
+    "onnx_int8_cpu": {
+      "n_examples": 75000,
+      "accuracy": 0.9503733333333333,
+      "f1": 0.9591069898261882,
+      "precision": 0.9488695652173913,
+      "recall": 0.9695677284641699,
+      "fnr": 0.030432271535830058,
+      "agreement_with_original_threshold_0_5": 0.9922266666666667
+    }
+  },
+  "quantization": {
+    "pytorch_saved_model": "fp32",
+    "onnx_export": "fp32",
+    "onnx_int8": "dynamic INT8 quantization",
+    "measured_comparison": "pytorch_fp32_cpu vs onnx_fp32_cpu vs onnx_int8_cpu"
+  }
+}

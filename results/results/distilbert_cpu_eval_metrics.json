@@ -1,0 +1,29 @@
+{
+  "pytorch_fp32_cpu": {
+    "n_examples": 75000,
+    "accuracy": 0.95076,
+    "f1": 0.9593903605713721,
+    "precision": 0.9499575357679493,
+    "recall": 0.9690123950419832,
+    "fnr": 0.03098760495801678,
+    "agreement_with_original_threshold_0_5": 1.0
+  },
+  "onnx_fp32_cpu": {
+    "n_examples": 75000,
+    "accuracy": 0.95076,
+    "f1": 0.9593903605713721,
+    "precision": 0.9499575357679493,
+    "recall": 0.9690123950419832,
+    "fnr": 0.03098760495801678,
+    "agreement_with_original_threshold_0_5": 1.0
+  },
+  "onnx_int8_cpu": {
+    "n_examples": 75000,
+    "accuracy": 0.9503733333333333,
+    "f1": 0.9591069898261882,
+    "precision": 0.9488695652173913,
+    "recall": 0.9695677284641699,
+    "fnr": 0.030432271535830058,
+    "agreement_with_original_threshold_0_5": 0.9922266666666667
+  }
+}

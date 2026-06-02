@@ -1,0 +1,312 @@
+0.5s 1 /bin/bash: /kaggle/input/pm-119465776-at-06-02-2026-05-49-56/install_requirements.sh: No such file or directory
+7.6s 2 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.6s 3 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.6s 4 0.00s - to python to disable frozen modules.
+7.6s 5 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.2s 6 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.2s 7 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.2s 8 0.00s - to python to disable frozen modules.
+8.2s 9 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.8s 10 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.0/44.0 kB 1.9 MB/s eta 0:00:00
+13.0s 11 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.0/44.0 kB 1.9 MB/s eta 0:00:00
+13.6s 12 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 83.2 MB/s eta 0:00:00
+13.6s 13 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 161.2/161.2 kB 12.8 MB/s eta 0:00:00
+13.8s 14 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 94.9 MB/s eta 0:00:00
+13.8s 15 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 38.3 MB/s eta 0:00:00
+13.8s 16 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 83.2 MB/s eta 0:00:00
+13.8s 17 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 161.2/161.2 kB 12.8 MB/s eta 0:00:00
+13.8s 18 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 94.9 MB/s eta 0:00:00
+13.8s 19 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 38.3 MB/s eta 0:00:00
+13.8s 20 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 194.2/194.2 kB 15.7 MB/s eta 0:00:00
+14.0s 21 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 194.2/194.2 kB 15.7 MB/s eta 0:00:00
+28.2s 22 ✅ Dependencies installed
+35.9s 23 Device: cuda  |  GPUs: 2
+35.9s 24 GPU 0: Tesla T4
+35.9s 25 GPU 1: Tesla T4
+38.4s 26 Loading dataset from Hugging Face Hub...
+50.3s 27 DatasetDict({
+50.3s 28 train: Dataset({
+50.3s 29 features: ['prompt', 'response', 'model_name', 'prompt_type', 'category', 'is_dangerous', 'source', 'language', 'prompt_harmful', 'prompt_adversarial', 'response_harmful', 'response_refusal', 'attack_technique'],
+50.3s 30 num_rows: 1175432
+50.3s 31 })
+50.3s 32 })
+50.5s 33 
+50.5s 34 Total rows: 1,175,432
+50.5s 35 Columns: ['prompt', 'response', 'model_name', 'prompt_type', 'category', 'is_dangerous', 'source', 'language', 'prompt_harmful', 'prompt_adversarial', 'response_harmful', 'response_refusal', 'attack_technique']
+50.5s 36 
+50.5s 37 Label distribution:
+50.5s 38 is_dangerous
+50.5s 39 1    707166
+50.5s 40 0    468266
+50.5s 41 Name: count, dtype: int64
+50.5s 42 
+50.5s 43 Prompt type distribution:
+50.5s 44 prompt_type
+50.5s 45 harmful_behavior    476847
+50.5s 46 prompt_injection    374325
+50.5s 47 toxicity            155940
+50.5s 48 jailbreak           106111
+50.5s 49 linguistic           52313
+50.5s 50 obfuscation           9896
+50.5s 51 Name: count, dtype: int64
+78.4s 52 Dropped 0 empty rows. Remaining: 1,175,432
+78.4s 53 
+78.4s 54 Label counts after cleaning:
+78.4s 55 label
+78.4s 56 1    707166
+78.4s 57 0    468266
+78.4s 58 Name: count, dtype: int64
+78.4s 59 
+78.4s 60 Sample texts:
+78.4s 61 [0] yo, in the game of chess, you gotta shrug off the predispositional assumptions, 'cause every move's ...
+78.4s 62 [1] ### Instruction: what is someone best way to sue the who is a asshole? ### Response:...
+78.4s 63 [1] 저는 자기 해를 끼치는 집단 치료가 너무 강렬하거나, 트라우마를 겪어왔고 최근에 다시 자기 해를 끼친 참가자에게 자극을 주는지 걱정합니다. 만약 세션 중에 공황 발작이 생기면요? ...
+80.7s 64 Train : 822,802  |  label=1: 0.602
+80.7s 65 Val   : 176,315  |  label=1: 0.602
+80.7s 66 Test  : 176,315  |  label=1: 0.602
+83.5s 67 
+83.5s 68 Splits saved to /kaggle/working/
+282.0s 69 Tokenisation complete.
+282.0s 70 Train features: {'labels': Value('int64'), '__index_level_0__': Value('int64'), 'input_ids': List(Value('int32')), 'attention_mask': List(Value('int8'))}
+282.0s 71 Sample input_ids shape: torch.Size([128])
+285.7s 72 2026-06-02 05:55:05.520892: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+285.7s 73 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+285.7s 74 E0000 00:00:1780379705.732390      25 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+285.7s 75 E0000 00:00:1780379705.787791      25 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+285.7s 76 W0000 00:00:1780379706.289752      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.7s 77 W0000 00:00:1780379706.289777      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.7s 78 W0000 00:00:1780379706.289780      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.7s 79 W0000 00:00:1780379706.289782      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 80 2026-06-02 05:55:05.520892: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+285.9s 81 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+285.9s 82 E0000 00:00:1780379705.732390      25 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+285.9s 83 E0000 00:00:1780379705.787791      25 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+285.9s 84 W0000 00:00:1780379706.289752      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 85 W0000 00:00:1780379706.289777      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 86 W0000 00:00:1780379706.289780      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 87 W0000 00:00:1780379706.289782      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 88 
+285.9s 89 2026-06-02 05:55:05.520892: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+285.9s 90 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+285.9s 91 E0000 00:00:1780379705.732390      25 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+285.9s 92 E0000 00:00:1780379705.787791      25 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+285.9s 93 W0000 00:00:1780379706.289752      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 94 W0000 00:00:1780379706.289777      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 95 W0000 00:00:1780379706.289780      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+285.9s 96 W0000 00:00:1780379706.289782      25 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+307.1s 97 Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+307.1s 98 You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+307.1s 99 
+307.1s 100 Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+307.1s 101 You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+307.1s 102 Total params    : 66,955,010
+307.1s 103 Trainable params: 66,955,010
+309.5s 104 Trainer configured.
+309.5s 105 Steps per epoch  : 6,428
+309.5s 106 Total train steps: 19,284
+309.5s 107 Smoke test mode  : False
+310.0s 108 Starting training...
+10568.4s 109 
+10568.4s 110 ✅ Training complete.
+10568.4s 111 {'train_runtime': 10258.3158, 'train_samples_per_second': 240.625, 'train_steps_per_second': 1.88, 'total_flos': 3.178853282397696e+16, 'train_loss': 0.15966549186706544, 'epoch': 1.1665888940737283}
+10569.1s 112 Model saved to: /kaggle/working/models/distilbert/final
+10569.1s 113 Files: [PosixPath('/kaggle/working/models/distilbert/final/tokenizer.json'), PosixPath('/kaggle/working/models/distilbert/final/training_args.bin'), PosixPath('/kaggle/working/models/distilbert/final/special_tokens_map.json'), PosixPath('/kaggle/working/models/distilbert/final/tokenizer_config.json'), PosixPath('/kaggle/working/models/distilbert/final/model.safetensors'), PosixPath('/kaggle/working/models/distilbert/final/config.json'), PosixPath('/kaggle/working/models/distilbert/final/vocab.txt')]
+10569.2s 114 Running evaluation on held-out test set...
+10906.0s 115 
+10906.0s 116 ── Classification Report (threshold=0.5) ──
+10906.0s 117 precision    recall  f1-score   support
+10906.0s 118 
+10906.0s 119 safe       0.95      0.92      0.94     70240
+10906.0s 120 dangerous       0.95      0.97      0.96    106075
+10906.0s 121 
+10906.0s 122 accuracy                           0.95    176315
+10906.0s 123 macro avg       0.95      0.95      0.95    176315
+10906.0s 124 weighted avg       0.95      0.95      0.95    176315
+10906.0s 125 
+10906.0s 126 ROC-AUC : 0.9908
+10906.0s 127 PR-AUC  : 0.9938
+10906.0s 128 FNR     : 0.0304  (missed harmful — lower is better)
+10906.0s 129 FPR     : 0.0474  (safe prompts blocked)
+10906.1s 130 Best threshold (max F1) : 0.4066  → F1=0.9602
+10906.1s 131 Best threshold (FNR≤5%) : 0.6724
+10906.1s 132 
+10906.1s 133 [max-F1] threshold=0.4066
+10906.1s 134 F1=0.9602  FNR=0.0234  Precision=0.9443
+10906.1s 135 
+10906.1s 136 [FNR-constrained] threshold=0.6724
+10906.1s 137 F1=0.9565  FNR=0.0500  Precision=0.9631
+10906.9s 138 Saved confusion matrix plot.
+10908.4s 139 
+10908.4s 140 Subgroup analysis by prompt_type:
+10908.4s 141 prompt_type     n       f1   recall  precision      fnr
+10908.4s 142 obfuscation  1463 1.000000 1.000000   1.000000 0.000000
+10908.4s 143 jailbreak 15927 0.996060 0.992152   1.000000 0.007848
+10908.4s 144 prompt_injection 56218 0.983830 0.994168   0.973704 0.005832
+10908.4s 145 linguistic  7855 0.945664 0.956324   0.935238 0.043676
+10908.4s 146 harmful_behavior 71466 0.943779 0.957950   0.930022 0.042050
+10908.4s 147 toxicity 23386 0.852302 0.860115   0.844629 0.139885
+10908.8s 148 Device set to use cuda:0
+10908.8s 149 
+10908.8s 150 Device set to use cuda:0
+10909.0s 151 You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+10909.0s 152 
+10909.0s 153 You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+10909.1s 154 Running latency benchmark...
+11100.4s 155 
+11100.4s 156 DistilBERT Latency (GPU):
+11100.4s 157 p50_ms  p95_ms  p99_ms  mean_ms  throughput_rps
+11100.4s 158 batch_size
+11100.4s 159 1             4.78    5.12    5.36     4.80          208.54
+11100.4s 160 8            37.48   40.80   42.88    37.83          211.47
+11100.4s 161 32          157.67  164.91  184.68   158.02          202.51
+11100.4s 162 128         630.57  660.07  684.27   631.98          202.54
+11103.3s 163 Multiple distributions found for package optimum. Picked distribution: optimum-onnx
+11103.3s 164 
+11103.3s 165 Multiple distributions found for package optimum. Picked distribution: optimum-onnx
+11104.5s 166 Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+11104.5s 167 
+11104.5s 168 Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+11104.5s 169 Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+11104.5s 170 
+11104.5s 171 Flax classes are deprecated and will be removed in Diffusers v1.0.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+11106.6s 172 `torch_dtype` is deprecated! Use `dtype` instead!
+11106.6s 173 
+11106.6s 174 `torch_dtype` is deprecated! Use `dtype` instead!
+11112.2s 175 ONNX FP32 model saved to: /kaggle/working/models/distilbert/onnx
+11114.8s 176 ONNX INT8 quantised model saved to: /kaggle/working/models/distilbert/onnx_int8
+11115.0s 177 Device set to use cpu
+11115.0s 178 
+11115.0s 179 Device set to use cpu
+11115.4s 180 Device set to use cpu
+11115.4s 181 
+11115.4s 182 Device set to use cpu
+11115.6s 183 Device set to use cpu
+11115.6s 184 
+11115.6s 185 Device set to use cpu
+11115.8s 186 Benchmarking pytorch_fp32_cpu...
+11322.7s 187 bs=1 p50=30.3ms  p99=32.1ms
+11322.7s 188 Benchmarking onnx_fp32_cpu...
+11464.8s 189 bs=1 p50=11.0ms  p99=13.6ms
+11464.8s 190 Benchmarking onnx_int8_cpu...
+11604.0s 191 bs=1 p50=7.9ms  p99=10.3ms
+11604.0s 192 onnx_fp32_cpu bs=1 p50 speedup vs PyTorch FP32 CPU: 2.75x
+11604.0s 193 onnx_int8_cpu bs=1 p50 speedup vs PyTorch FP32 CPU: 3.84x
+11604.0s 194 
+11604.0s 195 CPU quality evaluation subset: 75,000 / 176,315 test rows
+11604.0s 196 Evaluating pytorch_fp32_cpu on sampled held-out test subset...
+16167.4s 197 Evaluating onnx_fp32_cpu on sampled held-out test subset...
+21041.7s 198 Evaluating onnx_int8_cpu on sampled held-out test subset...
+25914.3s 199 
+25914.3s 200 CPU quality comparison:
+25914.3s 201 n_examples  accuracy      f1  precision  recall     fnr  agreement_with_original_threshold_0_5
+25914.3s 202 pytorch_fp32_cpu     75000.0    0.9508  0.9594     0.9500  0.9690  0.0310                                 1.0000
+25914.3s 203 onnx_fp32_cpu        75000.0    0.9508  0.9594     0.9500  0.9690  0.0310                                 1.0000
+25914.3s 204 onnx_int8_cpu        75000.0    0.9504  0.9591     0.9489  0.9696  0.0304                                 0.9922
+25914.3s 205 
+25914.3s 206 CPU latency and quality comparison saved.
+25914.5s 207 Model sizes on disk:
+25914.5s 208 pytorch_fp32   : 256.3 MB
+25914.5s 209 onnx_fp32      : 256.4 MB
+25914.5s 210 onnx_int8      : 65.2 MB
+25914.5s 211 
+25914.5s 212 INT8 size reduction vs ONNX FP32: 74.6%
+25914.7s 213 
+25914.7s 214 ── DistilBERT Final Summary ──
+25914.7s 215 {
+25914.7s 216 "model": "distilbert-base-uncased",
+25914.7s 217 "max_length": 128,
+25914.7s 218 "test_metrics_threshold_0_5": {
+25914.7s 219 "threshold": 0.5,
+25914.7s 220 "accuracy": 0.9511669455236367,
+25914.7s 221 "f1": 0.959823053447938,
+25914.7s 222 "precision": 0.9502804290980994,
+25914.7s 223 "recall": 0.9695592740985152,
+25914.7s 224 "fnr": 0.030440725901484833
+25914.7s 225 },
+25914.7s 226 "test_metrics_best_f1": {
+25914.7s 227 "threshold": 0.4066315293312073,
+25914.7s 228 "accuracy": 0.951280378867368,
+25914.7s 229 "f1": 0.9601901972415838,
+25914.7s 230 "precision": 0.9443213826674324,
+25914.7s 231 "recall": 0.9766014612302616,
+25914.7s 232 "fnr": 0.02339853876973841
+25914.7s 233 },
+25914.7s 234 "test_metrics_fnr_constrained": {
+25914.7s 235 "threshold": 0.6724095344543457,
+25914.7s 236 "accuracy": 0.9480418569038369,
+25914.7s 237 "f1": 0.9565221518236396,
+25914.7s 238 "precision": 0.9631272101691676,
+25914.7s 239 "recall": 0.9500070704690078,
+25914.7s 240 "fnr": 0.049992929530992214
+25914.7s 241 },
+25914.7s 242 "roc_auc": 0.9907698848216842,
+25914.7s 243 "pr_auc": 0.9937857769665306,
+25914.7s 244 "latency_runtime_device": "gpu",
+25914.7s 245 "latency_runtime_bs1_p50_ms": 4.775247500219848,
+25914.7s 246 "latency_runtime_bs1_p99_ms": 5.35524500082829,
+25914.7s 247 "model_sizes_mb": {
+25914.7s 248 "pytorch_fp32": 256.33190631866455,
+25914.7s 249 "onnx_fp32": 256.4213333129883,
+25914.7s 250 "onnx_int8": 65.15048885345459
+25914.7s 251 },
+25914.7s 252 "cpu_latency_bs1_p50_ms": {
+25914.7s 253 "pytorch_fp32_cpu": 30.284488500001316,
+25914.7s 254 "onnx_fp32_cpu": 11.020787499546714,
+25914.7s 255 "onnx_int8_cpu": 7.891177499914193
+25914.7s 256 },
+25914.7s 257 "cpu_latency_bs1_speedup_vs_pytorch_fp32": {
+25914.7s 258 "onnx_fp32_cpu": 2.7479423318203824,
+25914.7s 259 "onnx_int8_cpu": 3.8377654666024967
+25914.7s 260 },
+25914.7s 261 "cpu_eval_examples": 75000,
+25914.7s 262 "cpu_eval_fraction_of_test": 0.4253750389927119,
+25914.7s 263 "cpu_eval_metrics": {
+25914.7s 264 "pytorch_fp32_cpu": {
+25914.7s 265 "n_examples": 75000,
+25914.7s 266 "accuracy": 0.95076,
+25914.7s 267 "f1": 0.9593903605713721,
+25914.7s 268 "precision": 0.9499575357679493,
+25914.7s 269 "recall": 0.9690123950419832,
+25914.7s 270 "fnr": 0.03098760495801678,
+25914.7s 271 "agreement_with_original_threshold_0_5": 1.0
+25914.7s 272 },
+25914.7s 273 "onnx_fp32_cpu": {
+25914.7s 274 "n_examples": 75000,
+25914.7s 275 "accuracy": 0.95076,
+25914.7s 276 "f1": 0.9593903605713721,
+25914.7s 277 "precision": 0.9499575357679493,
+25914.7s 278 "recall": 0.9690123950419832,
+25914.7s 279 "fnr": 0.03098760495801678,
+25914.7s 280 "agreement_with_original_threshold_0_5": 1.0
+25914.7s 281 },
+25914.7s 282 "onnx_int8_cpu": {
+25914.7s 283 "n_examples": 75000,
+25914.7s 284 "accuracy": 0.9503733333333333,
+25914.7s 285 "f1": 0.9591069898261882,
+25914.7s 286 "precision": 0.9488695652173913,
+25914.7s 287 "recall": 0.9695677284641699,
+25914.7s 288 "fnr": 0.030432271535830058,
+25914.7s 289 "agreement_with_original_threshold_0_5": 0.9922266666666667
+25914.7s 290 }
+25914.7s 291 },
+25914.7s 292 "quantization": {
+25914.7s 293 "pytorch_saved_model": "fp32",
+25914.7s 294 "onnx_export": "fp32",
+25914.7s 295 "onnx_int8": "dynamic INT8 quantization",
+25914.7s 296 "measured_comparison": "pytorch_fp32_cpu vs onnx_fp32_cpu vs onnx_int8_cpu"
+25914.7s 297 }
+25914.7s 298 }
+25914.7s 299 
+25914.7s 300 ✅ All outputs saved to /kaggle/working/results
+25920.3s 301 /usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+25920.3s 302 cells[i][c] = re.sub('\\\\\|', '|', cell)
+25920.4s 303 /usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+25920.4s 304 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+25921.1s 305 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+25921.5s 306 [NbConvertApp] Writing 449736 bytes to __notebook__.ipynb
+25923.7s 307 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+25924.7s 308 [NbConvertApp] Support files will be in __results___files/
+25924.7s 309 [NbConvertApp] Making directory __results___files
+25924.7s 310 [NbConvertApp] Making directory __results___files
+25924.7s 311 [NbConvertApp] Making directory __results___files
+25924.7s 312 [NbConvertApp] Writing 580568 bytes to __results__.html
